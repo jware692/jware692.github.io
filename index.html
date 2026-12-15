@@ -4,32 +4,40 @@
     <meta charset="utf-8" />
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <meta
-      content="Joshua Ware — Systems and Network Infrastructure portfolio. NJIT Computer Science student with experience in Linux environments, Cisco networking, distributed systems, and cybersecurity fundamentals."
+      content="Joshua Ware — Systems and Network Infrastructure portfolio. NJIT Computer Science graduate with experience in Linux environments, Cisco networking, distributed systems, and cybersecurity fundamentals."
       name="description"
     />
     <title>Joshua Ware | Systems &amp; Network Infrastructure</title>
     <link
-      href="data:image/svg+xml,&lt;svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22&gt;&lt;text y=%22.9em%22 font-size=%2290%22&gt;💻&lt;/text&gt;&lt;/svg&gt;"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231e40af'/%3E%3Ctext x='50%25' y='53%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='system-ui, sans-serif' font-weight='700' font-size='28'%3EJW%3C/text%3E%3C/svg%3E"
       rel="icon"
     />
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@600;700&amp;display=swap"
       rel="stylesheet"
     />
     <!-- Social Media & Search Meta Tags -->
-    <meta content="#09090b" name="theme-color" />
+    <meta content="#0c0c0e" name="theme-color" />
     <meta content="website" property="og:type" />
     <meta
       content="Joshua Ware | Systems &amp; Network Infrastructure"
       property="og:title"
     />
     <meta
-      content="NJIT Computer Science student focused on Linux systems, Cisco networking, distributed applications, and secure infrastructure."
+      content="NJIT Computer Science graduate focused on Linux systems, Cisco networking, distributed applications, and secure infrastructure."
       property="og:description"
     />
     <meta content="https://jware692.github.io/" property="og:url" />
+    <meta
+      content="https://jware692.github.io/assets/og-preview.png"
+      property="og:image"
+    />
+    <meta
+      content="Joshua Ware — Systems &amp; Network Infrastructure portfolio preview card"
+      property="og:image:alt"
+    />
     <meta content="summary_large_image" name="twitter:card" />
     <meta
       content="Joshua Ware | Systems &amp; Network Infrastructure"
@@ -38,6 +46,10 @@
     <meta
       content="Explore my work in Linux infrastructure, networking, distributed systems, and cybersecurity fundamentals."
       name="twitter:description"
+    />
+    <meta
+      content="https://jware692.github.io/assets/og-preview.png"
+      name="twitter:image"
     />
     <!-- Apply saved theme before first paint to prevent flash -->
     <script>
@@ -52,24 +64,20 @@
     </script>
     <style>
       :root {
-        --bg: #09090b;
-        --card-bg: rgba(20, 20, 23, 0.82);
-        --card-border: rgba(255, 255, 255, 0.08);
-        --card-hover: rgba(30, 30, 35, 0.92);
+        --bg: #0c0c0e;
+        --card-bg: #141417;
+        --card-border: #27272a;
         --primary: #3b82f6;
         --primary-hover: #2563eb;
-        --primary-glow: rgba(59, 130, 246, 0.15);
-        --heading: #ffffff;
-        --text: #f4f4f5;
+        --primary-glow: rgba(59, 130, 246, 0.12);
+        --heading: #fafafa;
+        --text: #e4e4e7;
         --text-muted: #a1a1aa;
-        --tag-bg: rgba(37, 99, 235, 0.16);
+        --tag-bg: rgba(59, 130, 246, 0.12);
         --tag-text: #93c5fd;
-        --hero-bar: linear-gradient(90deg, #1d4ed8, #3b82f6, #60a5fa);
-        --surface-subtle: rgba(255, 255, 255, 0.04);
-        --btn-bg: rgba(255, 255, 255, 0.05);
-        --diag-bg: rgba(0, 0, 0, 0.3);
-        --pill-bg: rgba(59, 130, 246, 0.08);
-        --pill-border: rgba(59, 130, 246, 0.25);
+        --surface-subtle: #1c1c21;
+        --btn-bg: #18181b;
+        --pill-border: rgba(59, 130, 246, 0.35);
       }
 
       /* Crisp Light Mode Theme */
@@ -77,7 +85,6 @@
         --bg: #f8fafc;
         --card-bg: #ffffff;
         --card-border: #e2e8f0;
-        --card-hover: #f1f5f9;
         --primary: #1e40af;
         --primary-hover: #1e3a8a;
         --primary-glow: rgba(30, 64, 175, 0.08);
@@ -86,16 +93,9 @@
         --text-muted: #475569;
         --tag-bg: #eff6ff;
         --tag-text: #1d4ed8;
-        --hero-bar: linear-gradient(90deg, #1e3a8a, #1e40af, #3b82f6);
         --surface-subtle: #f1f5f9;
         --btn-bg: #f8fafc;
-        --diag-bg: #f1f5f9;
-        --pill-bg: #eff6ff;
         --pill-border: #bfdbfe;
-      }
-
-      :root.light-mode body {
-        background-image: none;
       }
 
       * {
@@ -111,27 +111,15 @@
           sans-serif;
         background-color: var(--bg);
         color: var(--text);
-        line-height: 1.6;
-        padding: 60px 20px 40px 20px;
-        background-image:
-          radial-gradient(
-            circle at 15% 15%,
-            rgba(59, 130, 246, 0.06) 0%,
-            transparent 40%
-          ),
-          radial-gradient(
-            circle at 85% 65%,
-            rgba(30, 64, 175, 0.05) 0%,
-            transparent 40%
-          );
-        background-attachment: fixed;
+        line-height: 1.65;
+        padding: 56px 20px 40px 20px;
         transition:
-          background-color 0.25s ease,
-          color 0.25s ease;
+          background-color 0.2s ease,
+          color 0.2s ease;
       }
 
       .container {
-        max-width: 880px;
+        max-width: 860px;
         margin: 0 auto;
       }
 
@@ -139,25 +127,14 @@
       .hero {
         background: var(--card-bg);
         border: 1px solid var(--card-border);
-        backdrop-filter: blur(12px);
-        padding: 40px;
-        border-radius: 20px;
-        margin-bottom: 40px;
+        border-top: 3px solid var(--primary);
+        padding: 36px 40px;
+        border-radius: 8px;
+        margin-bottom: 44px;
         position: relative;
-        overflow: hidden;
         transition:
-          background-color 0.25s ease,
-          border-color 0.25s ease;
-      }
-
-      .hero::before {
-        content: "";
-        position: absolute;
-        top: 0;
-        left: 0;
-        right: 0;
-        height: 3px;
-        background: var(--hero-bar);
+          background-color 0.2s ease,
+          border-color 0.2s ease;
       }
 
       .theme-toggle {
@@ -167,69 +144,61 @@
         background: var(--btn-bg);
         border: 1px solid var(--card-border);
         color: var(--text-muted);
-        padding: 6px 12px;
-        border-radius: 6px;
+        padding: 5px 10px;
+        border-radius: 5px;
         font-family: "JetBrains Mono", monospace;
-        font-size: 0.75rem;
+        font-size: 0.74rem;
         cursor: pointer;
-        transition: all 0.2s;
+        transition:
+          border-color 0.15s ease,
+          color 0.15s ease;
       }
 
       .theme-toggle:hover {
-        background: var(--primary-glow);
         border-color: var(--primary);
         color: var(--primary);
       }
 
+      h1,
+      .section-title,
+      .card-title {
+        font-family: "Space Grotesk", "Inter", sans-serif;
+      }
+
       h1 {
-        font-size: 2.5rem;
+        font-size: 2.35rem;
         font-weight: 700;
-        letter-spacing: -0.03em;
+        letter-spacing: -0.025em;
         color: var(--heading);
-        margin-bottom: 6px;
+        margin-bottom: 4px;
       }
 
       .hero-subtitle {
-        font-size: 1.1rem;
+        font-size: 1.05rem;
         color: var(--primary);
         font-weight: 500;
+        margin-bottom: 6px;
+      }
+
+      .hero-meta {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 0.82rem;
+        font-weight: 500;
+        color: var(--text);
         margin-bottom: 18px;
       }
 
-      .status-pill {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        background: var(--pill-bg);
-        border: 1px solid var(--pill-border);
-        padding: 4px 12px;
-        border-radius: 999px;
-        font-size: 0.8rem;
-        font-family: "JetBrains Mono", monospace;
-        color: var(--primary);
-        margin-bottom: 14px;
-      }
-
-      .hero-diagnostics {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 16px;
-        margin: 18px 0 24px 0;
-        padding: 10px 14px;
-        background: var(--diag-bg);
-        border: 1px solid var(--card-border);
-        border-radius: 8px;
-        font-family: "JetBrains Mono", monospace;
-        font-size: 0.78rem;
+      .hero-bio {
         color: var(--text-muted);
-        align-items: center;
+        max-width: 650px;
+        font-size: 0.96rem;
       }
 
       .contact-bar {
         display: flex;
         flex-wrap: wrap;
-        gap: 12px;
-        margin-top: 20px;
+        gap: 10px;
+        margin-top: 24px;
       }
 
       .btn {
@@ -237,14 +206,17 @@
         align-items: center;
         gap: 8px;
         padding: 8px 14px;
-        font-size: 0.88rem;
+        font-size: 0.86rem;
         font-weight: 500;
         color: var(--text);
         background: var(--btn-bg);
         border: 1px solid var(--card-border);
-        border-radius: 8px;
+        border-radius: 6px;
         text-decoration: none;
-        transition: all 0.2s ease;
+        transition:
+          background-color 0.15s ease,
+          border-color 0.15s ease,
+          color 0.15s ease;
         cursor: pointer;
         font-family: inherit;
       }
@@ -253,25 +225,37 @@
         background: var(--primary-glow);
         border-color: var(--primary);
         color: var(--primary);
-        transform: translateY(-2px);
       }
 
       .btn svg {
-        width: 16px;
-        height: 16px;
+        width: 15px;
+        height: 15px;
         fill: currentColor;
+      }
+
+      .btn-primary {
+        background: var(--primary);
+        color: #ffffff;
+        border-color: var(--primary);
+      }
+
+      .btn-primary:hover {
+        background: var(--primary-hover);
+        color: #ffffff;
+        border-color: var(--primary-hover);
       }
 
       /* Section Styles */
       section {
-        margin-bottom: 40px;
+        margin-bottom: 44px;
       }
 
       .section-title {
         font-size: 1.25rem;
         font-weight: 600;
+        letter-spacing: -0.01em;
         color: var(--heading);
-        margin-bottom: 20px;
+        margin-bottom: 18px;
         display: flex;
         align-items: center;
         gap: 12px;
@@ -288,19 +272,16 @@
       .card {
         background: var(--card-bg);
         border: 1px solid var(--card-border);
-        backdrop-filter: blur(8px);
-        border-radius: 14px;
-        padding: 24px;
-        margin-bottom: 20px;
+        border-radius: 8px;
+        padding: 22px 24px;
+        margin-bottom: 16px;
         transition:
-          background-color 0.25s ease,
-          border-color 0.2s,
-          transform 0.2s;
+          background-color 0.2s ease,
+          border-color 0.15s ease;
       }
 
       .card:hover {
         border-color: var(--primary);
-        transform: translateY(-2px);
       }
 
       .card-header {
@@ -313,18 +294,18 @@
       }
 
       .card-title {
-        font-size: 1.15rem;
+        font-size: 1.12rem;
         font-weight: 600;
         color: var(--heading);
       }
 
       .date-badge {
-        font-size: 0.8rem;
+        font-size: 0.78rem;
         color: var(--text-muted);
         font-family: "JetBrains Mono", monospace;
         background: var(--surface-subtle);
-        padding: 4px 10px;
-        border-radius: 6px;
+        padding: 3px 9px;
+        border-radius: 4px;
         border: 1px solid var(--card-border);
       }
 
@@ -337,10 +318,10 @@
 
       .tag {
         font-family: "JetBrains Mono", monospace;
-        font-size: 0.75rem;
+        font-size: 0.74rem;
         background: var(--tag-bg);
         color: var(--tag-text);
-        padding: 3px 8px;
+        padding: 2px 8px;
         border-radius: 4px;
       }
 
@@ -349,9 +330,9 @@
       }
 
       li {
-        margin-bottom: 8px;
+        margin-bottom: 7px;
         color: var(--text-muted);
-        font-size: 0.95rem;
+        font-size: 0.94rem;
       }
 
       li:last-child {
@@ -366,56 +347,113 @@
       .skills-grid {
         display: grid;
         grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-        gap: 16px;
+        gap: 14px;
       }
 
       .skill-card {
         background: var(--card-bg);
         border: 1px solid var(--card-border);
-        border-radius: 12px;
-        padding: 18px;
+        border-radius: 8px;
+        padding: 16px 18px;
         transition:
-          background-color 0.25s ease,
-          border-color 0.2s;
+          background-color 0.2s ease,
+          border-color 0.15s ease;
       }
 
       .skill-label {
-        font-size: 0.85rem;
-        font-weight: 600;
+        font-size: 0.78rem;
+        font-family: "JetBrains Mono", monospace;
+        font-weight: 500;
         text-transform: uppercase;
-        letter-spacing: 0.05em;
+        letter-spacing: 0.04em;
         color: var(--primary);
-        margin-bottom: 8px;
+        margin-bottom: 6px;
       }
 
       .skill-value {
-        font-size: 0.92rem;
+        font-size: 0.91rem;
         color: var(--text-muted);
         line-height: 1.5;
       }
 
       /* Beyond Cards */
       .beyond-title {
+        font-family: "Space Grotesk", "Inter", sans-serif;
         font-size: 1rem;
+        font-weight: 600;
         color: var(--heading);
-        margin-bottom: 8px;
+        margin-bottom: 6px;
       }
 
       /* Link Icons */
       .link-btn {
         display: inline-flex;
         align-items: center;
-        gap: 6px;
+        gap: 4px;
         color: var(--primary);
         text-decoration: none;
-        font-size: 0.85rem;
+        font-family: "Inter", sans-serif;
+        font-size: 0.84rem;
         font-weight: 500;
         margin-left: 8px;
-        transition: opacity 0.2s;
       }
 
       .link-btn:hover {
         text-decoration: underline;
+      }
+
+      /* Architecture Flow */
+      .architecture-summary {
+        display: grid;
+        gap: 10px;
+        margin: 16px 0 18px;
+      }
+
+      .architecture-flow {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(
+            0,
+            1fr
+          );
+        align-items: center;
+        gap: 8px;
+      }
+
+      .architecture-arrow {
+        color: var(--primary);
+        font-size: 1.1rem;
+        font-weight: 600;
+      }
+
+      .architecture-storage {
+        justify-self: center;
+        width: min(100%, 260px);
+        text-align: center;
+      }
+
+      .architecture-node {
+        min-width: 0;
+        padding: 10px 12px;
+        border: 1px solid var(--card-border);
+        border-radius: 6px;
+        background: var(--surface-subtle);
+      }
+
+      .architecture-node strong,
+      .architecture-node span {
+        display: block;
+      }
+
+      .architecture-node strong {
+        color: var(--heading);
+        font-size: 0.82rem;
+        margin-bottom: 2px;
+      }
+
+      .architecture-node span {
+        color: var(--text-muted);
+        font-size: 0.72rem;
+        line-height: 1.4;
       }
 
       /* Compact Footer */
@@ -429,7 +467,7 @@
         flex-wrap: wrap;
         gap: 12px;
         font-family: "JetBrains Mono", monospace;
-        font-size: 0.78rem;
+        font-size: 0.76rem;
         color: var(--text-muted);
       }
 
@@ -442,26 +480,6 @@
         text-decoration: underline;
       }
 
-      @media (max-width: 650px) {
-        .hero {
-          padding: 24px;
-          padding-top: 60px;
-        }
-        h1 {
-          font-size: 2rem;
-        }
-        .card-header {
-          flex-direction: column;
-        }
-        .date-badge {
-          align-self: flex-start;
-        }
-        .theme-toggle {
-          top: 16px;
-          right: 16px;
-        }
-      }
-
       /* Logo Styles */
       .header-with-logo {
         display: flex;
@@ -472,7 +490,7 @@
       .org-logo {
         width: 40px;
         height: 40px;
-        border-radius: 8px;
+        border-radius: 6px;
         object-fit: contain;
         background: var(--surface-subtle);
         border: 1px solid var(--card-border);
@@ -488,17 +506,17 @@
       /* Fixed Left Sidebar Navigation */
       .sidebar-nav {
         position: fixed;
-        top: 100px;
-        left: calc(50% - 440px - 180px);
-        width: 150px;
+        top: 96px;
+        left: calc(50% - 430px - 175px);
+        width: 145px;
         display: flex;
         flex-direction: column;
-        gap: 10px;
+        gap: 8px;
         z-index: 100;
       }
 
       .sidebar-nav .nav-label {
-        font-size: 0.72rem;
+        font-size: 0.7rem;
         font-family: "JetBrains Mono", monospace;
         text-transform: uppercase;
         letter-spacing: 0.08em;
@@ -509,11 +527,14 @@
       .sidebar-nav a {
         color: var(--text-muted);
         text-decoration: none;
-        font-size: 0.85rem;
+        font-size: 0.82rem;
         font-weight: 500;
         padding: 4px 8px;
         border-left: 2px solid var(--card-border);
-        transition: all 0.2s ease;
+        transition:
+          color 0.15s ease,
+          border-color 0.15s ease,
+          background-color 0.15s ease;
         font-family: "JetBrains Mono", monospace;
       }
 
@@ -521,45 +542,7 @@
       .sidebar-nav a.active {
         color: var(--primary);
         border-left-color: var(--primary);
-        padding-left: 14px;
         background: var(--surface-subtle);
-      }
-
-      @media (max-width: 1280px) {
-        .sidebar-nav {
-          display: none;
-        }
-      }
-
-      /* Print-Friendly Stylesheet */
-      @media print {
-        :root {
-          --primary: #1e40af;
-          --tag-bg: #eff6ff;
-          --tag-text: #1d4ed8;
-        }
-        body {
-          background: #ffffff !important;
-          color: #000000 !important;
-          font-size: 11pt;
-        }
-        .sidebar-nav,
-        #themeToggle,
-        .btn,
-        .site-footer {
-          display: none !important;
-        }
-        .card,
-        .skill-card {
-          border: 1px solid #ccc !important;
-          background: none !important;
-          break-inside: avoid;
-          box-shadow: none !important;
-        }
-        a {
-          text-decoration: none !important;
-          color: #000000 !important;
-        }
       }
 
       /* Focus visibility and responsive navigation */
@@ -577,61 +560,10 @@
         display: none;
       }
 
-      .btn-primary {
-        background: var(--primary);
-        color: #ffffff;
-        border-color: var(--primary);
-      }
-      .btn-primary:hover {
-        background: var(--primary-hover);
-        color: #ffffff;
-        border-color: var(--primary-hover);
-      }
-
-      .architecture-summary {
-        display: grid;
-        gap: 10px;
-        margin: 16px 0 18px;
-      }
-      .architecture-flow {
-        display: grid;
-        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
-        align-items: center;
-        gap: 8px;
-      }
-      .architecture-arrow {
-        color: var(--primary);
-        font-size: 1.15rem;
-        font-weight: 600;
-      }
-      .architecture-storage {
-        justify-self: center;
-        width: min(100%, 260px);
-        text-align: center;
-      }
-      .architecture-node {
-        min-width: 0;
-        padding: 12px;
-        border: 1px solid var(--card-border);
-        border-radius: 9px;
-        background: var(--surface-subtle);
-      }
-      .architecture-node strong,
-      .architecture-node span {
-        display: block;
-      }
-      .architecture-node strong {
-        color: var(--heading);
-        font-size: 0.82rem;
-        margin-bottom: 4px;
-      }
-      .architecture-node span {
-        color: var(--text-muted);
-        font-size: 0.72rem;
-        line-height: 1.4;
-      }
-
-      @media (max-width: 1280px) {
+      @media (max-width: 1260px) {
+        .sidebar-nav {
+          display: none;
+        }
         .mobile-nav {
           display: flex;
           position: sticky;
@@ -643,7 +575,7 @@
           margin: 0 0 18px;
           background: var(--bg);
           border: 1px solid var(--card-border);
-          border-radius: 10px;
+          border-radius: 6px;
           scrollbar-width: thin;
         }
         .mobile-nav a {
@@ -653,9 +585,9 @@
           font:
             0.76rem "JetBrains Mono",
             monospace;
-          padding: 7px 10px;
+          padding: 6px 10px;
           border: 1px solid var(--card-border);
-          border-radius: 6px;
+          border-radius: 5px;
         }
         .mobile-nav a:hover,
         .mobile-nav a:focus-visible,
@@ -667,6 +599,23 @@
       }
 
       @media (max-width: 650px) {
+        .hero {
+          padding: 24px;
+          padding-top: 56px;
+        }
+        h1 {
+          font-size: 1.95rem;
+        }
+        .card-header {
+          flex-direction: column;
+        }
+        .date-badge {
+          align-self: flex-start;
+        }
+        .theme-toggle {
+          top: 16px;
+          right: 16px;
+        }
         .architecture-flow {
           grid-template-columns: 1fr;
         }
@@ -694,9 +643,36 @@
         }
       }
 
+      /* Print-Friendly Stylesheet */
       @media print {
-        .mobile-nav {
+        :root {
+          --primary: #1e40af;
+          --tag-bg: #eff6ff;
+          --tag-text: #1d4ed8;
+        }
+        body {
+          background: #ffffff !important;
+          color: #000000 !important;
+          font-size: 11pt;
+        }
+        .sidebar-nav,
+        .mobile-nav,
+        #themeToggle,
+        .btn,
+        .site-footer {
           display: none !important;
+        }
+        .card,
+        .skill-card,
+        .hero {
+          border: 1px solid #ccc !important;
+          background: none !important;
+          break-inside: avoid;
+          box-shadow: none !important;
+        }
+        a {
+          text-decoration: none !important;
+          color: #000000 !important;
         }
       }
     </style>
@@ -705,19 +681,24 @@
   <body>
     <!-- Desktop Fixed Table of Contents -->
     <nav aria-label="Table of Contents" class="sidebar-nav">
-      <div class="nav-label">// Navigate</div>
-      <a href="#projects">01. Projects</a><a href="#skills">02. Skills</a
-      ><a href="#experience">03. Experience</a
-      ><a href="#education">04. Education</a
-      ><a href="#beyond">05. Leadership</a>
+      <div class="nav-label">Contents</div>
+      <a href="#projects">01. Projects</a>
+      <a href="#skills">02. Skills</a>
+      <a href="#experience">03. Experience</a>
+      <a href="#education">04. Education</a>
+      <a href="#beyond">05. Leadership</a>
     </nav>
     <div class="container">
-      <!-- Hero / Header -->
+      <!-- Mobile Navigation -->
       <nav aria-label="Mobile navigation" class="mobile-nav">
-        <a href="#projects">Projects</a><a href="#skills">Skills</a
-        ><a href="#experience">Experience</a><a href="#education">Education</a
-        ><a href="#beyond">Leadership</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#beyond">Leadership</a>
       </nav>
+
+      <!-- Hero / Header -->
       <header class="hero" id="top">
         <button
           aria-label="Toggle color theme"
@@ -729,56 +710,19 @@
         </button>
         <h1>Joshua Ware</h1>
         <div class="hero-subtitle">Systems &amp; Network Infrastructure</div>
-        <div class="status-pill">
-          <span
-            style="
-              display: inline-block;
-              width: 7px;
-              height: 7px;
-              border-radius: 50%;
-              background: #22c55e;
-              box-shadow: 0 0 8px #22c55e;
-            "
-          ></span>
-          B.S. Computer Science • Expected December 2026
+        <div class="hero-meta">
+          B.S. Computer Science (IT Minor), NJIT • Class of Dec 2026
         </div>
-        <p style="color: var(--text-muted); max-width: 600px">
-          Computer Science student at NJIT focused on Linux systems, network
-          infrastructure, and secure, reliable computing environments. I have
-          experience with Cisco networking equipment, multi-VM Linux
-          deployments, message-queue-based systems, and full-stack applications.
-          I’m interested in systems engineering, network administration, and
-          cybersecurity roles where I can build, maintain, troubleshoot, and
-          secure technology infrastructure.
+        <p class="hero-bio">
+          I'm a Computer Science graduate from NJIT (IT minor) focused on Linux
+          systems, network infrastructure, and reliable backend services. Most
+          of my hands-on work involves configuring Cisco switches and lab
+          networks, running multi-VM Linux environments, and connecting
+          distributed services with RabbitMQ, MySQL, and Python. I'm looking for
+          full-time roles in systems engineering, network administration, or
+          security.
         </p>
-        <!-- Hero Machine & Diagnostic Status -->
-        <div class="hero-diagnostics" id="hero-diagnostics">
-          <div style="display: flex; align-items: center; gap: 6px">
-            <span
-              style="
-                width: 8px;
-                height: 8px;
-                background: #22c55e;
-                border-radius: 50%;
-                box-shadow: 0 0 6px #22c55e;
-                display: inline-block;
-              "
-            ></span>
-            <span
-              >Node:
-              <strong style="color: var(--text)">NJIT Systems</strong></span
-            >
-          </div>
-          <div>
-            OS: <strong style="color: var(--text)">Windows/Ubuntu</strong>
-          </div>
-          <div>
-            Status:
-            <strong style="color: var(--primary)"
-              >Seeking Full-Time Roles</strong
-            >
-          </div>
-        </div>
+
         <div class="contact-bar">
           <a
             class="btn btn-primary"
@@ -793,7 +737,6 @@
             </svg>
             View Resume
           </a>
-          <!-- Interactive Click-to-Copy Email -->
           <button class="btn" id="copyEmailBtn" onclick="copyEmail()">
             <svg viewbox="0 0 24 24">
               <path
@@ -802,7 +745,6 @@
             </svg>
             <span id="emailBtnText">jware31402@gmail.com</span>
           </button>
-
           <a
             class="btn"
             href="https://github.com/jware692"
@@ -831,6 +773,7 @@
           </a>
         </div>
       </header>
+
       <!-- Projects Section -->
       <section id="projects">
         <h2 class="section-title">Infrastructure &amp; Systems Projects</h2>
@@ -866,11 +809,12 @@
               <div class="architecture-node">
                 <strong>Web Frontend</strong><span>Application interface</span>
               </div>
-              <span class="architecture-arrow" aria-hidden="true">↔</span>
+              <span aria-hidden="true" class="architecture-arrow">↔</span>
               <div class="architecture-node">
-                <strong>RabbitMQ</strong><span>Asynchronous AMQP messaging</span>
+                <strong>RabbitMQ</strong
+                ><span>Asynchronous AMQP messaging</span>
               </div>
-              <span class="architecture-arrow" aria-hidden="true">↔</span>
+              <span aria-hidden="true" class="architecture-arrow">↔</span>
               <div class="architecture-node">
                 <strong>DMZ API Proxy</strong><span>External API requests</span>
               </div>
@@ -882,20 +826,20 @@
           <ul>
             <li>
               Built a distributed movie discovery platform with trending
-              catalogs, search, and media details powered by the Trakt.tv API.
+              catalogs, search, and media details backed by the Trakt.tv API.
             </li>
             <li>
-              Used RabbitMQ message brokering to decouple the web frontend and
-              DMZ API proxy for asynchronous AMQP requests and authentication
-              workflows.
+              Decoupled the web frontend and DMZ API proxy with RabbitMQ to
+              handle asynchronous AMQP requests and user authentication across
+              services.
             </li>
             <li>
-              Configured and maintained multi-VM Linux environments with
-              isolated network zones, systemd background daemons, and MySQL
-              persistence.
+              Configured multi-VM Linux environments with isolated network
+              zones, systemd background workers, and MySQL persistence.
             </li>
           </ul>
         </div>
+
         <div class="card">
           <div class="card-header">
             <h3 class="card-title">
@@ -904,7 +848,7 @@
                 style="
                   display: inline-block;
                   font-family: &quot;JetBrains Mono&quot;, monospace;
-                  font-size: 0.78rem;
+                  font-size: 0.76rem;
                   font-weight: 500;
                   color: var(--text-muted);
                   margin-left: 8px;
@@ -923,22 +867,20 @@
           </div>
           <ul>
             <li>
-              Served as Lead Frontend UI Architect on a 4-person Agile team
-              building an industry-sponsored consumer product safety and
-              certification web application.
+              Led frontend UI development on a 4-person Agile team building an
+              industry-sponsored product safety and certification directory.
             </li>
             <li>
-              Engineered responsive product cards, multi-criteria catalog
-              filters, and interactive document verification modals consuming
-              backend REST endpoints.
+              Built responsive product cards, multi-criteria catalog filters,
+              and document verification modals wired to backend REST endpoints.
             </li>
             <li>
-              Built administrative review dashboards and upload-validation views
-              enabling moderators to inspect, approve, and manage compliance
-              records.
+              Implemented moderator review dashboards and upload-validation
+              views for inspecting and approving compliance records.
             </li>
           </ul>
         </div>
+
         <div class="card">
           <div class="card-header">
             <h3 class="card-title">
@@ -964,24 +906,25 @@
           </div>
           <ul>
             <li>
-              Developed a full-stack SaaS platform analyzing job requirements to
-              dynamically synthesize customized resumes and cover letters.
+              Built a full-stack web application that parses job descriptions to
+              generate tailored resumes and cover letters.
             </li>
             <li>
-              Architected a unified relational database schema to securely
-              persist user profiles, historical submissions, and application
-              artifacts.
+              Designed a normalized SQLite schema with SQLAlchemy to store user
+              profiles, submission history, and generated documents.
             </li>
             <li>
-              Implemented modular persistence pipelines handling real-time
-              frontend state management and application tracking metrics.
+              Wrote FastAPI endpoints and state management logic for tracking
+              application statuses across the frontend.
             </li>
           </ul>
         </div>
 
         <div class="card">
           <div class="card-header">
-            <h3 class="card-title">Machine Learning &amp; Generative AI Systems</h3>
+            <h3 class="card-title">
+              Machine Learning &amp; Generative AI Systems
+            </h3>
             <span class="date-badge">Academic</span>
           </div>
           <div class="tag-container">
@@ -993,22 +936,23 @@
           </div>
           <ul>
             <li>
-              Analyzed GPT-2 transformer internals across 12 attention blocks,
-              evaluating coreference attention heads, token-level cross-entropy
-              loss, and greedy versus temperature-sampled decoding.
+              Inspected GPT-2 transformer internals across 12 attention blocks,
+              comparing coreference attention heads, token-level cross-entropy
+              loss, and greedy vs. temperature-sampled decoding.
             </li>
             <li>
-              Evaluated conditional diffusion models across denoising timesteps,
-              measuring label-conditioning sensitivity, latent interpolation, and
-              layer-wise gradient distributions.
+              Tested conditional diffusion models across denoising timesteps to
+              measure label-conditioning sensitivity, latent interpolation, and
+              layer-wise gradients.
             </li>
             <li>
               Implemented Logistic Regression and Perceptron classifiers from
-              scratch in vectorized NumPy, analyzing decision boundaries and
-              gradient descent convergence.
+              scratch in NumPy to plot decision boundaries and measure gradient
+              descent convergence.
             </li>
           </ul>
         </div>
+
         <div class="card">
           <div class="card-header">
             <h3 class="card-title">SADAL Language Compiler Parser</h3>
@@ -1021,16 +965,17 @@
           </div>
           <ul>
             <li>
-              Constructed a custom lexical analyzer and recursive-descent syntax
-              parser for a bespoke programming grammar.
+              Wrote a lexical analyzer and recursive-descent parser in C++ for a
+              custom programming language grammar.
             </li>
             <li>
-              Engineered custom tokenization routines, concrete syntax trees,
-              structured syntax errors, and pointer-safe memory management.
+              Implemented tokenization, concrete syntax tree construction, and
+              line-accurate syntax error reporting.
             </li>
           </ul>
         </div>
       </section>
+
       <!-- Technical Skills -->
       <section id="skills">
         <h2 class="section-title">Technical Skills</h2>
@@ -1076,6 +1021,7 @@
           </div>
         </div>
       </section>
+
       <!-- Experience Section -->
       <section id="experience">
         <h2 class="section-title">IT &amp; Professional Experience</h2>
@@ -1101,8 +1047,7 @@
             </li>
             <li>
               Terminated, tested, and validated structured Ethernet cabling
-              using T568A/T568B standards to support reliable connectivity in
-              student lab pods.
+              (T-568A/B) and punchdown boards for student lab pods.
             </li>
             <li>
               Diagnosed workstation connectivity issues, isolated hardware
@@ -1114,7 +1059,7 @@
         <div class="card">
           <div class="card-header">
             <h3 class="card-title">Math Instructor / Tutor</h3>
-            <span class="date-badge">May 2025 – Sep 2026</span>
+            <span class="date-badge">2025 – 2026</span>
           </div>
           <p
             style="
@@ -1127,18 +1072,16 @@
           </p>
           <ul>
             <li>
-              Instructed students in comprehensive mathematical concepts,
-              translating abstract theories into practical, understandable
-              solutions.
+              Taught algebra, calculus, and discrete math topics, breaking down
+              abstract problems into clear step-by-step methods.
             </li>
             <li>
-              Assessed individual student strengths and gaps to create tailored
-              learning tracks to support comprehension and test preparation.
+              Assessed student knowledge gaps to build tailored study plans for
+              classwork and exam preparation.
             </li>
             <li>
-              Developed strong communication and mentoring skills by guiding
-              students through challenging coursework and fostering academic
-              independence.
+              Mentored students one-on-one and in small groups to build
+              independent problem-solving habits.
             </li>
           </ul>
         </div>
@@ -1158,22 +1101,21 @@
           </p>
           <ul>
             <li>
-              Trained and onboarded 7 incoming staff members on front-of-house
-              service standards, workflow procedures, and point-of-sale
-              operations.
+              Trained and onboarded 7 new staff members on point-of-sale
+              workflows and front-of-house operations.
             </li>
             <li>
               Managed high-volume customer orders and balanced daily cash
-              drawers with consistent precision in a fast-paced environment.
+              drawers during peak service hours.
             </li>
             <li>
-              Collaborated with kitchen and floor teams to resolve operational
-              bottlenecks during peak hours, ensuring order accuracy and
-              customer satisfaction.
+              Coordinated between kitchen and counter staff to keep order
+              accuracy high under rush conditions.
             </li>
           </ul>
         </div>
       </section>
+
       <!-- Education Section -->
       <section id="education">
         <h2 class="section-title">Education</h2>
@@ -1220,11 +1162,12 @@
             <strong style="color: var(--text)">Key Coursework:</strong>
             Operating Systems, Intensive Linux Programming, Computer Systems
             &amp; Networks, Systems Integration, Software Engineering Design,
-            Introduction to Cryptography, Cybersecurity, Machine Learning,
-            Intro to Generative AI
+            Introduction to Cryptography, Cybersecurity, Machine Learning, Intro
+            to Generative AI
           </p>
         </div>
       </section>
+
       <!-- Beyond the Terminal Section -->
       <section id="beyond">
         <h2 class="section-title">Leadership &amp; Interests</h2>
@@ -1236,7 +1179,7 @@
           "
         >
           <div class="card" style="margin-bottom: 0">
-            <h3 class="beyond-title">🎮 Esports Leadership</h3>
+            <h3 class="beyond-title">Esports Leadership</h3>
             <p
               style="
                 font-size: 0.88rem;
@@ -1245,12 +1188,11 @@
               "
             >
               Assistant Captain for NJIT's collegiate Rainbow Six Siege team.
-              Lead tactical prep, execute mid-round shotcalling, and maintain
-              high-pressure team coordination.
+              Handled match prep, mid-round shotcalling, and team coordination.
             </p>
           </div>
           <div class="card" style="margin-bottom: 0">
-            <h3 class="beyond-title">⚾ Competitive Athletics</h3>
+            <h3 class="beyond-title">Competitive Athletics</h3>
             <p
               style="
                 font-size: 0.88rem;
@@ -1258,13 +1200,13 @@
                 line-height: 1.5;
               "
             >
-              3-year varsity letterman in Bowling and Baseball; active adult
-              league competitor. Driven by consistency, mechanical precision,
-              and collaborative accountability.
+              3-year varsity letterman in Bowling and Baseball, and active
+              league bowler. Focused on consistency, mechanics, and team
+              accountability.
             </p>
           </div>
           <div class="card" style="margin-bottom: 0">
-            <h3 class="beyond-title">📊 Sports Analytics</h3>
+            <h3 class="beyond-title">Sports Analytics</h3>
             <p
               style="
                 font-size: 0.88rem;
@@ -1272,13 +1214,14 @@
                 line-height: 1.5;
               "
             >
-              Passionate baseball and hockey follower with an eye for deep
-              sabermetrics, efficiency ratings, and situational win-probability
-              data.
+              Follows baseball and hockey closely with an interest in
+              sabermetrics, player efficiency metrics, and win-probability
+              models.
             </p>
           </div>
         </div>
       </section>
+
       <!-- Compact Footer -->
       <footer class="site-footer">
         <div>© 2026 Joshua Ware • Systems &amp; Network Infrastructure</div>
@@ -1310,7 +1253,7 @@
         btn.textContent = isLight ? "theme: light" : "theme: dark";
         const themeMeta = document.querySelector('meta[name="theme-color"]');
         if (themeMeta) {
-          themeMeta.setAttribute("content", isLight ? "#f8fafc" : "#09090b");
+          themeMeta.setAttribute("content", isLight ? "#f8fafc" : "#0c0c0e");
         }
         try {
           localStorage.setItem("portfolio-theme", isLight ? "light" : "dark");
@@ -1323,54 +1266,6 @@
       if (document.documentElement.classList.contains("light-mode")) {
         document.getElementById("themeToggle").textContent = "theme: light";
       }
-
-      // Developer Console Easter Egg
-      console.log(
-        `%c
-   ██╗ ██████╗ ███████╗██╗  ██╗██╗   ██╗ █████╗     ██╗    ██╗ █████╗ ██████╗ ███████╗
-   ██║██╔═══██╗██╔════╝██║  ██║██║   ██║██╔══██╗    ██║    ██║██╔══██╗██╔══██╗██╔════╝
-   ██║██║   ██║███████╗███████║██║   ██║███████║    ██║ █╗ ██║███████║██████╔╝█████╗  
-██   ██║██║   ██║╚════██║██╔══██║██║   ██║██╔══██║    ██║███╗██║██╔══██║██╔══██╗██╔══╝  
-╚█████╔╝╚██████╔╝███████║██║  ██║╚██████╔╝██║  ██║    ╚███╔███╔╝██║  ██║██║  ██║███████╗
- ╚════╝  ╚═════╝ ╚══════╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝     ╚══╝╚══╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝
-
-Joshua Ware — Systems & Software Portfolio
-Type help() to view available console commands.
-`,
-        "color: #3b82f6; font-family: monospace; font-size: 8.5px; line-height: 1.1; font-weight: bold;",
-      );
-
-      // Developer Console Easter Egg Functions
-      const consoleBio =
-        "NJIT Computer Science student focused on Linux systems, network infrastructure, distributed applications, and cybersecurity fundamentals.";
-      const consoleSkills =
-        "Cisco IOS, Layer-2 switching, Linux (Ubuntu/Kali), systemd, RabbitMQ, Apache, MySQL, Python, Bash, C/C++, Java, React, FastAPI, PyTorch";
-      const consoleContact =
-        "Email: jware31402@gmail.com | GitHub: github.com/jware692 | LinkedIn: linkedin.com/in/joshua-ware-9b8848286";
-
-      function showHelp() {
-        console.table([
-          {
-            command: "bio",
-            description: "Learn more about my technical background",
-          },
-          {
-            command: "skills",
-            description: "Print technical stacks & toolsets",
-          },
-          {
-            command: "contact",
-            description: "Print direct contact information",
-          },
-        ]);
-        return "💡 Type bio, skills, or contact to run them!";
-      }
-
-      // Console commands are callable: help(), bio(), skills(), contact().
-      window.help = showHelp;
-      window.bio = () => consoleBio;
-      window.skills = () => consoleSkills;
-      window.contact = () => consoleContact;
 
       // Scroll Spy for Left Sidebar Table of Contents
       const navLinks = document.querySelectorAll(
