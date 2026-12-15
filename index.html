@@ -588,21 +588,6 @@
         border-color: var(--primary-hover);
       }
 
-      .project-featured-label {
-        display: inline-block;
-        vertical-align: middle;
-        margin-right: 9px;
-        padding: 3px 7px;
-        border: 1px solid var(--pill-border);
-        border-radius: 5px;
-        color: var(--primary);
-        background: var(--pill-bg);
-        font:
-          500 0.65rem "JetBrains Mono",
-          monospace;
-        letter-spacing: 0.04em;
-      }
-
       .architecture-summary {
         display: grid;
         gap: 10px;
@@ -610,10 +595,7 @@
       }
       .architecture-flow {
         display: grid;
-        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(
-            0,
-            1fr
-          );
+        grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
         align-items: center;
         gap: 8px;
       }
@@ -818,8 +800,8 @@
                 d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"
               ></path>
             </svg>
-            <span id="emailBtnText">jware31402@gmail.com</span></button
-          ><a class="btn" href="mailto:jware31402@gmail.com">Contact Me</a>
+            <span id="emailBtnText">jware31402@gmail.com</span>
+          </button>
 
           <a
             class="btn"
@@ -851,10 +833,10 @@
       </header>
       <!-- Projects Section -->
       <section id="projects">
+        <h2 class="section-title">Infrastructure &amp; Systems Projects</h2>
         <div class="card">
           <div class="card-header">
             <h3 class="card-title">
-              <span class="project-featured-label">FLAGSHIP PROJECT</span>
               Distributed Movie Discovery &amp; Tracking Platform
               <a
                 class="link-btn"
@@ -886,8 +868,7 @@
               </div>
               <span class="architecture-arrow" aria-hidden="true">↔</span>
               <div class="architecture-node">
-                <strong>RabbitMQ</strong
-                ><span>Asynchronous AMQP messaging</span>
+                <strong>RabbitMQ</strong><span>Asynchronous AMQP messaging</span>
               </div>
               <span class="architecture-arrow" aria-hidden="true">↔</span>
               <div class="architecture-node">
@@ -915,7 +896,6 @@
             </li>
           </ul>
         </div>
-        <h2 class="section-title">Infrastructure &amp; Systems Projects</h2>
         <div class="card">
           <div class="card-header">
             <h3 class="card-title">
@@ -1001,9 +981,7 @@
 
         <div class="card">
           <div class="card-header">
-            <h3 class="card-title">
-              Machine Learning &amp; Generative AI Systems
-            </h3>
+            <h3 class="card-title">Machine Learning &amp; Generative AI Systems</h3>
             <span class="date-badge">Academic</span>
           </div>
           <div class="tag-container">
@@ -1021,8 +999,8 @@
             </li>
             <li>
               Evaluated conditional diffusion models across denoising timesteps,
-              measuring label-conditioning sensitivity, latent interpolation,
-              and layer-wise gradient distributions.
+              measuring label-conditioning sensitivity, latent interpolation, and
+              layer-wise gradient distributions.
             </li>
             <li>
               Implemented Logistic Regression and Perceptron classifiers from
@@ -1242,8 +1220,8 @@
             <strong style="color: var(--text)">Key Coursework:</strong>
             Operating Systems, Intensive Linux Programming, Computer Systems
             &amp; Networks, Systems Integration, Software Engineering Design,
-            Introduction to Cryptography, Cybersecurity, Machine Learning, Intro
-            to Generative AI
+            Introduction to Cryptography, Cybersecurity, Machine Learning,
+            Intro to Generative AI
           </p>
         </div>
       </section>
@@ -1316,7 +1294,7 @@
           await navigator.clipboard.writeText(email);
           textSpan.textContent = "Copied to clipboard!";
         } catch (error) {
-          textSpan.textContent = "Use Contact Me to email";
+          textSpan.textContent = "Select & copy email";
           window.location.href = `mailto:${email}`;
         }
         window.setTimeout(() => {
